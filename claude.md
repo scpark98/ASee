@@ -74,3 +74,16 @@
   - **(B) 점진적 백그라운드 베이킹**: 프레임0 즉시 표시·재생 + 나머지 백그라운드 워커가 BGRA 굽고 UI 스레드로 marshal 해 `add_frame_from_raw` → **체감 로딩 ≈ 즉시**. (위 2026-07-30 "남은 카드" 와 동일 아이디어.)
   - **(A+B)** 결합 가능. 대상이 아이콘 위주면 A 만으로 큰 효과, 텍스트까지 매끄럽게는 예열+A, 체감 로딩까지 잡으려면 B 추가.
   - **손댈 곳**: `Common/SCSvg.cpp`(`build_frames`/`build_frames_stream` 의 렌더 루프 병렬화), `Common/directx/CSCD2Image/SCD2Image.cpp`(`load_svg` — B 의 백그라운드 marshal).
+
+---
+
+## 자체 패치 (Self Patch)
+
+2026-09-07 적용. 공통 모듈 `Common/system/CSCSelfPatch/SCSelfPatch.{h,cpp}` 를 쓴다 —
+`InitInstance` 앞부분에서 `m_self_patch.startup()`, `ExitInstance` 에서 `m_self_patch.shutdown()`.
+
+- 서버 폴더: `/download/tools/KoinoTools/ASee` (`ss.linkmemine.com:443`)
+- 실행한 그 자리에서 패치한다. 정해진 설치 폴더가 없으므로 exe 를 어디에 두든 바로가기·시작프로그램 등록이 그대로 유효하다.
+- 부팅 자동 실행 등록은 하지 않는다.
+
+원리·배포 절차는 <https://koinodoc.atlassian.net/wiki/spaces/2HfRugOJ0HVK/pages/48562184> 참조.

@@ -48,6 +48,12 @@
     <ClInclude Include="$(CommonLibDir)\Functions.h">
       <Filter>Common</Filter>
     </ClInclude>
+    <ClInclude Include="$(CommonLibDir)\system\CSCSelfPatch\SCSelfPatch.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="$(CommonLibDir)\zip\zip\unzip.h">
+      <Filter>Common</Filter>
+    </ClInclude>
     <ClInclude Include="$(CommonLibDir)\MemoryDC.h">
       <Filter>Common</Filter>
     </ClInclude>
@@ -67,9 +73,6 @@
       <Filter>Common</Filter>
     </ClInclude>
     <ClInclude Include="$(CommonLibDir)\messagebox\Win32InputBox\Win32InputBox.h">
-      <Filter>Common</Filter>
-    </ClInclude>
-    <ClInclude Include="$(CommonLibDir)\CDialog\SCThemeDlg\SCThemeDlg.h">
       <Filter>Common</Filter>
     </ClInclude>
     <ClInclude Include="$(CommonLibDir)\CButton\SCSystemButtons\SCSystemButtons.h">
@@ -153,6 +156,12 @@
     <ClInclude Include="ExportSvgToGifDlg.h">
       <Filter>헤더 파일</Filter>
     </ClInclude>
+    <ClInclude Include="$(CommonLibDir)\SCApng.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CToolTipCtrl\CSCToolTipCtrl\SCToolTipCtrl.h">
+      <Filter>Common</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="ASee.cpp">
@@ -168,6 +177,12 @@
       <Filter>Common</Filter>
     </ClCompile>
     <ClCompile Include="$(CommonLibDir)\Functions.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\system\CSCSelfPatch\SCSelfPatch.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\zip\zip\unzip.cpp">
       <Filter>Common</Filter>
     </ClCompile>
     <ClCompile Include="$(CommonLibDir)\CStatic\SCStatic\SCStatic.cpp">
@@ -186,9 +201,6 @@
       <Filter>Common</Filter>
     </ClCompile>
     <ClCompile Include="$(CommonLibDir)\messagebox\Win32InputBox\Win32InputBox.cpp">
-      <Filter>Common</Filter>
-    </ClCompile>
-    <ClCompile Include="$(CommonLibDir)\CDialog\SCThemeDlg\SCThemeDlg.cpp">
       <Filter>Common</Filter>
     </ClCompile>
     <ClCompile Include="$(CommonLibDir)\CButton\SCSystemButtons\SCSystemButtons.cpp">
@@ -334,6 +346,102 @@
     </ClCompile>
     <ClCompile Include="ExportSvgToGifDlg.cpp">
       <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\SCApng.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\png.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngerror.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngget.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngmem.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngpread.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngread.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngrio.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngrtran.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngrutil.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngset.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngtrans.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngwio.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngwrite.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngwtran.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\lpng1658\pngwutil.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\adler32.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\compress.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\crc32.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\deflate.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\gzclose.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\gzlib.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\gzread.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\gzwrite.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\infback.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\inffast.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\inflate.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\inftrees.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\trees.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\uncompr.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="$(CommonLibDir)\3rdparty\zlib-1.3.2\zutil.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CToolTipCtrl\CSCToolTipCtrl\SCToolTipCtrl.cpp">
+      <Filter>Common</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

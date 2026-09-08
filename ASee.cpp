@@ -53,6 +53,13 @@ BOOL CASeeApp::InitInstance()
 {
 	SetRegistryKey(_T("Legends Software"));
 
+	//20260907 by claude. 새 버전 검사. 교체는 실행한 그 자리에서 한다. UI 초기화보다 먼저 한다 —
+	//패치하는 경우에는 창을 띄우지 않고 죽고, 배치파일이 이어서 새 exe 를 띄운다.
+	m_self_patch.server_path = _T("/download/tools/KoinoTools/ASee");
+
+	if (m_self_patch.startup())
+		return FALSE;
+
 	//CoInitializeEx()를 호출하지 않거나 COINIT_MULTITHREADED로 실행할 경우 ::SHBrowseForFolder() api가 응답하지 않음.
 	//기존 프로젝트들에서는 이를 호출하지 않아도 폴더선택창이 제대로 열렸으나
 	//Direct2D를 이용하는 이 프로젝트에서는 문제가 발생했다.
@@ -190,3 +197,10 @@ BOOL CASeeApp::InitInstance()
 	return FALSE;
 }
 
+int CASeeApp::ExitInstance()
+{
+	//20260907 by claude. 교체하지 못하고 남은 <exe>_ 가 있으면 여기서 한 번 더 시도한다.
+	m_self_patch.shutdown();
+
+	return CWinApp::ExitInstance();
+}
